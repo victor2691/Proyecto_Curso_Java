@@ -1,4 +1,4 @@
-# Gestor de Comunidad (Victor IA) 🚀
+# Gestor de Comunidad
 
 Sistema de consola desarrollado en **Java** para la gestión integral de miembros, líderes y actividades de una comunidad. Aplica conceptos avanzados de Programación Orientada a Objetos (POO) y Estructuras de Datos.
 
