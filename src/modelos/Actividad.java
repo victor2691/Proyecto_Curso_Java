@@ -9,7 +9,7 @@ public class Actividad {
     private String nombre;
     private String fecha;
     private int cupoMaximo;
-    // Guardamos solo los IDs de las personas que asistieron
+    // Guardamos solo los IDs de las personas que asistiero
     private Set<Integer> asistentesIds; // guarda el ID la referencia de la persona se una HashSet ya que no permite duplicados en una asistencia en el mismo ID de activadad
 
     public Actividad(int id, String nombre, String fecha, int cupoMaximo) {
